@@ -4,7 +4,7 @@ Used as starter template / foundation: [Clips Kitty](https://github.com/ColinGPT
 
 The upstream application predates the hackathon. Its Twitch Clips/Autopilot additions were developed October 30-31, 2026. This standalone web application is assembled November 1, 2026. Reused code is not claimed as newly authored here; fresh repository history does not erase its origin. Eligibility is determined by the organizers.
 
-Upstream source snapshot: `cc1bcbc0aa5b6d518959e3daaac16545b21ff740`. The original GNU AGPL v3 license is retained.
+Upstream source snapshot: `cc1bcbc0aa5b6d518959e3daaac16545b21ff740`. This repository is licensed under the Apache License 2.0; see LICENSE and NOTICE.
 
 | Upstream | Local library |
 |---|---|

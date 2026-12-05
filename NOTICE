@@ -1,0 +1,83 @@
+Clips Kitty Autopilot
+Copyright 2026 ColinGPT9
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not
+use this software except in compliance with the License. You may obtain a
+copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
+WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the
+License for the specific language governing permissions and limitations
+under the License.
+
+The full text is in LICENSE. PROVENANCE.md lists the code taken from
+Clips Kitty (github.com/ColinGPT9/clips-studio), which is Apache-2.0 too.
+
+
+-------------------------------------------------------------------------------
+Copyleft components
+-------------------------------------------------------------------------------
+
+This project's own code is Apache-2.0, but the media install (the [media]
+extra and the Docker image) installs or downloads some components that keep
+a copyleft licence. Anyone who redistributes a build or an image that
+includes them must follow those licences for those parts:
+
+  ultralytics (YOLOv8) and the YOLOv8n pose      AGPL-3.0
+    weights it runs
+  FFmpeg (the Docker image's Debian package,     GPL (it is built with
+    or the one on the host's PATH)                GPL components such
+                                                  as libx264)
+  PyAV's bundled FFmpeg libraries, installed     GPL (libx264, libx265)
+    with faster-whisper, which include the GPL
+    codecs libx264 and libx265
+
+
+-------------------------------------------------------------------------------
+Third-party components
+-------------------------------------------------------------------------------
+
+Each keeps its own licence, which this project's Apache-2.0 licence does not
+change:
+
+  ultralytics (YOLOv8)      AGPL-3.0     pose tracking; the yolov8n-pose.pt
+                                         weights are downloaded on first use
+                                         and checked by SHA-256
+                                         (autopilot/engine/models.py)
+  TalkNet-ASD               MIT          active speaker detection; the model
+                                         code is vendored unmodified under
+                                         autopilot/vendor/talknet/ (c) 2021
+                                         Tao Ruijie, with its LICENSE.md; its
+                                         pretrained weights are downloaded on
+                                         first use and checked by SHA-256
+  faster-whisper            MIT          transcription; its model weights are
+                                         downloaded on first use and are MIT
+                                         (Systran/faster-whisper, converted
+                                         from OpenAI Whisper)
+  PyAV (av)                 BSD-3-Clause audio decoding for faster-whisper; its
+                                         wheel bundles FFmpeg libraries built
+                                         with GPL codecs (libx264, libx265),
+                                         so those libraries are GPL
+  FFmpeg                    GPL build    all encoding, decoding and muxing;
+                                         run as a separate program, never
+                                         linked
+  PyTorch / torchvision     BSD-3-Clause tensor runtime
+  OpenCV (opencv-python-    Apache-2.0   frame decoding and analysis
+    headless)
+  python-speech-features    MIT          audio features for TalkNet
+  SciPy                     BSD-3-Clause signal processing
+  NumPy                     BSD-3-Clause arrays
+  yt-dlp                    Unlicense    downloading source clips
+  FastAPI / Uvicorn         MIT          the web app and its server
+  Requests                  Apache-2.0   HTTP calls to Twitch and WoopSocial
+  cryptography              Apache-2.0   encrypted stored tokens
+                            or BSD-3-
+                            Clause
+  tzdata                    Apache-2.0   time zones
+  DejaVu fonts              Bitstream    caption text in the Docker image
+                            Vera licence
+                            and public
+                            domain

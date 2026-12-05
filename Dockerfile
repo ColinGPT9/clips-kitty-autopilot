@@ -5,7 +5,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg fonts-de
     && useradd --create-home --uid 10001 kitty \
     && mkdir /data && chown kitty:kitty /data
 WORKDIR /app
-COPY pyproject.toml LICENSE README.md ./
+COPY pyproject.toml LICENSE NOTICE README.md ./
 COPY autopilot ./autopilot
 RUN pip install --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu \
     && pip install --no-cache-dir '.[media]'

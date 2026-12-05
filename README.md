@@ -8,7 +8,7 @@ A standalone, self-hosted web app for the moments a Twitch community already cho
 
 **BYOK — bring your own keys, accounts and hosting.** Each installation uses your own Twitch application/viewer authorization, WoopSocial API key and social profiles, and your own computer or cloud server. Provider usage and hosting costs belong to the accounts you connect. This repository supplies no shared credentials, publishing account, paid quota or public demo login. Whisper captions and Gaming rendering run locally on your machine/server; they do not require an OpenAI API key or use the project creator's Codex allowance. See [BYOK setup and privacy](docs/BYOK.md).
 
-**Used as starter template / foundation:** [Clips Kitty](https://github.com/ColinGPT9/clips-studio), a pre-existing AGPL application, provides reusable Twitch/WoopSocial adapters and the Gaming renderer. This is a separate repository and runnable application with its own dashboard, database and worker. See [source provenance](PROVENANCE.md) for reused code and dates; the source app is not represented as newly created here.
+**Used as starter template / foundation:** [Clips Kitty](https://github.com/ColinGPT9/clips-studio), a pre-existing open-source application, provides reusable Twitch/WoopSocial adapters and the Gaming renderer. This is a separate repository and runnable application with its own dashboard, database and worker. See [source provenance](PROVENANCE.md) for reused code and dates; the source app is not represented as newly created here.
 
 **Run it on your own AWS server:** follow the [step-by-step AWS Lightsail setup guide](docs/AWS_SETUP.md), including server creation, HTTPS, login, account connections, updates and troubleshooting.
 
@@ -102,4 +102,4 @@ Tests use synthetic fixtures and offline provider fakes. Tests marked `media` us
 - [Judge setup](docs/JUDGE_SETUP.md)
 - [Provenance](PROVENANCE.md)
 
-Licensed under [GNU AGPL v3](LICENSE). This project uses Twitch and WoopSocial APIs and is not endorsed by those services.
+Licensed under the [Apache License 2.0](LICENSE); third-party components keep their own licences (see [NOTICE](NOTICE)). This project uses Twitch and WoopSocial APIs and is not endorsed by those services.
